@@ -1,0 +1,56 @@
+# =====================================================
+# Staj Takip Web Sitesi - .gitignore
+# Bu dosyada yazan klasör/dosyalar GitHub'a yüklenmez.
+# =====================================================
+
+# ---------- Visual Studio / .NET (backend) ----------
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+TestResults/
+*.pdb
+*.cache
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Gizli bilgiler (veritabanı şifresi vb.) içeren ayar dosyaları
+appsettings.Development.json
+appsettings.Local.json
+*.env
+.env
+.env.local
+
+# ---------- React / Node.js (frontend) ----------
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Editörler ve işletim sistemi ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
